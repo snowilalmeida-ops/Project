@@ -1,0 +1,96 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8fafc;
+  color: #111827;
+  line-height: 1.6;
+}
+
+/* Main App */
+#root {
+  min-height: 100vh;
+}
+
+/* Page Container */
+.page-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* Common Section Styling */
+section {
+  padding: 60px 8%;
+}
+
+section h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+section p {
+  font-size: 1rem;
+  color: #4b5563;
+}
+
+/* Buttons */
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4f46e5;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #3730a3;
+  transform: translateY(-2px);
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Cards */
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  section {
+    padding: 40px 5%;
+  }
+
+  section h1 {
+    font-size: 2rem;
+  }
+
+  section h2 {
+    font-size: 1.8rem;
+  }
+}

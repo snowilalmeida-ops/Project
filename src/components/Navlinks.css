@@ -1,0 +1,16 @@
+.nav-links {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #111827;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #f97316;
+}
