@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import "./NavLinks.css";
+import "./Navlinks.css";
 export function NavLinks() {
     return (
         <div className="nav-links">
